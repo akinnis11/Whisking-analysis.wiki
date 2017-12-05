@@ -1,3 +1,3 @@
 Welcome to the Whisking-analysis wiki!
 
-![](Whisking-analysis/whiskingGUI1.PNG)
+![](https://github.com/akinnis11/Whisking-analysis/whiskingGUI1.PNG)
